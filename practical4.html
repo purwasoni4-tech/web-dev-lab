@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator | Practical 4</title>
+  <meta name="description" content="Interactive Student Marks Calculator built with JavaScript functions, validation, conditional grading, addEventListener(), and DOM manipulation.">
+  <link rel="stylesheet" href="css/practical4.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <span class="eyebrow">Practical 4 &middot; JavaScript Fundamentals</span>
+        <h1>Student Marks Calculator</h1>
+      </div>
+      <a class="back-link" href="index.html">&larr; Lab Index</a>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Enter Student Details</h2>
+      <p class="hint">Enter a student name and marks between <strong>0</strong> and <strong>100</strong> for all five subjects.</p>
+
+      <form id="marks-form" novalidate>
+        <div class="field full">
+          <label for="student-name">Student Name</label>
+          <input type="text" id="student-name" name="studentName" placeholder="e.g., Purva Soni" autocomplete="name">
+          <span class="error-msg" id="err-name" aria-live="polite"></span>
+        </div>
+
+        <div class="subjects-grid">
+          <div class="field">
+            <label for="sub-web">Web Development <span class="range">/100</span></label>
+            <input type="number" id="sub-web" min="0" max="100" step="1" placeholder="0 - 100">
+            <span class="error-msg" id="err-web" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sub-dsa">Data Structures <span class="range">/100</span></label>
+            <input type="number" id="sub-dsa" min="0" max="100" step="1" placeholder="0 - 100">
+            <span class="error-msg" id="err-dsa" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sub-dbms">Database Systems <span class="range">/100</span></label>
+            <input type="number" id="sub-dbms" min="0" max="100" step="1" placeholder="0 - 100">
+            <span class="error-msg" id="err-dbms" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sub-cn">Computer Networks <span class="range">/100</span></label>
+            <input type="number" id="sub-cn" min="0" max="100" step="1" placeholder="0 - 100">
+            <span class="error-msg" id="err-cn" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="sub-math">Discrete Mathematics <span class="range">/100</span></label>
+            <input type="number" id="sub-math" min="0" max="100" step="1" placeholder="0 - 100">
+            <span class="error-msg" id="err-math" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="form-alert" id="form-alert" role="alert" hidden></div>
+
+        <div class="actions">
+          <button type="button" id="calculate-btn" class="btn btn-primary">Calculate Result</button>
+          <button type="button" id="sample-btn" class="btn btn-secondary">Load Sample</button>
+          <button type="button" id="reset-btn" class="btn btn-ghost">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card result-card" aria-labelledby="result-heading" aria-live="polite">
+      <h2 id="result-heading">Result Summary</h2>
+
+      <div id="empty-state" class="empty-state">
+        <p>Submit student marks on the left to dynamically generate the total, percentage, grade, and subject breakdown.</p>
+      </div>
+
+      <div id="result-panel" hidden>
+        <div class="student-banner">
+          <div>
+            <span class="label">Student Name</span>
+            <strong id="out-name">&mdash;</strong>
+          </div>
+          <span id="out-status" class="status-pill">&mdash;</span>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="label">Total Marks</span>
+            <strong id="out-total">0 / 500</strong>
+          </div>
+          <div class="metric">
+            <span class="label">Percentage</span>
+            <strong id="out-percentage">0.00%</strong>
+          </div>
+          <div class="metric">
+            <span class="label">Grade</span>
+            <strong id="out-grade" class="grade-badge">&mdash;</strong>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Overall Score</span>
+            <span id="out-remark">&mdash;</span>
+          </div>
+          <div class="progress-track">
+            <div id="out-progress" class="progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <h3 class="breakdown-title">Subject Breakdown</h3>
+        <ul id="out-breakdown" class="breakdown-list"></ul>
+      </div>
+
+      <details class="grading-scale">
+        <summary>View Grading Scale</summary>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Percentage</th>
+              <th scope="col">Grade</th>
+              <th scope="col">Remark</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>90% &ndash; 100%</td><td>O</td><td>Outstanding</td></tr>
+            <tr><td>80% &ndash; 89.99%</td><td>A+</td><td>Excellent</td></tr>
+            <tr><td>70% &ndash; 79.99%</td><td>A</td><td>Very Good</td></tr>
+            <tr><td>60% &ndash; 69.99%</td><td>B+</td><td>Good</td></tr>
+            <tr><td>50% &ndash; 59.99%</td><td>B</td><td>Above Average</td></tr>
+            <tr><td>40% &ndash; 49.99%</td><td>C</td><td>Pass</td></tr>
+            <tr><td>Below 40%</td><td>F</td><td>Needs Improvement</td></tr>
+          </tbody>
+        </table>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Created by Purva Soni (<a href="https://github.com/purwasoni4-tech" target="_blank" rel="noopener noreferrer">purwasoni4-tech</a>) &middot; Practical 4 (RU-100-01-00002-V2 | Set C)</p>
+    </div>
+  </footer>
+
+  <script src="js/practical4.js"></script>
+</body>
+</html>

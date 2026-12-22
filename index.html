@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Laboratory | Purva Soni (Set C)</title>
+  <meta name="description" content="Index of all five Web Development Laboratory practicals (RU-100-01-00002-V2 | Set C) by Purva Soni.">
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --ink: #182230;
+      --muted: #566376;
+      --accent: #0f6270;
+      --accent-soft: #e6f3f5;
+      --border: #dde4ee;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 0 2rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.8rem, 3.8vw, 2.5rem);
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    header a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    main {
+      padding: 2.25rem 0 3.25rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 4px 16px rgba(24, 34, 48, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #b7d3d8;
+      box-shadow: 0 12px 26px rgba(24, 34, 48, 0.09);
+    }
+
+    .unit {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .card h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      flex: 1;
+    }
+
+    .cta {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="eyebrow">Rungta International Skills University, Bhilai &middot; Set C</span>
+      <h1>Web Development Laboratory</h1>
+      <p>
+        Course Code: <strong>RU-100-01-00002-V2</strong> &middot;
+        Student: <strong>Purva Soni</strong>
+        (<a href="https://github.com/purwasoni4-tech" target="_blank" rel="noopener noreferrer">github.com/purwasoni4-tech</a>)
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <a class="card" href="practical1.html">
+        <span class="unit">Practical 1 &middot; Unit 1</span>
+        <h2>Personal Profile Webpage</h2>
+        <p>Semantic HTML5 structure, portrait image with dimensions, education table, interests, website links, and email anchor.</p>
+        <span class="cta">Open practical1.html &rarr;</span>
+      </a>
+
+      <a class="card" href="practical2.html">
+        <span class="unit">Practical 2 &middot; Unit 2</span>
+        <h2>College Fest Information Page</h2>
+        <p>TechVista 2026 webpage with in-page section links, 3-image gallery, native HTML5 audio player, and schedule table.</p>
+        <span class="cta">Open practical2.html &rarr;</span>
+      </a>
+
+      <a class="card" href="practical3.html">
+        <span class="unit">Practical 3 &middot; Unit 3</span>
+        <h2>Product Showcase (CSS)</h2>
+        <p>External stylesheet with CSS Grid layout, hover transitions, positioned sale badges, and responsive media queries.</p>
+        <span class="cta">Open practical3.html &rarr;</span>
+      </a>
+
+      <a class="card" href="practical4.html">
+        <span class="unit">Practical 4 &middot; Unit 4</span>
+        <h2>Student Marks Calculator (JS)</h2>
+        <p>5-subject marks form with input validation, total/percentage functions, grade conditionals, addEventListener(), and DOM updates.</p>
+        <span class="cta">Open practical4.html &rarr;</span>
+      </a>
+
+      <a class="card" href="practical5-portfolio/index.html">
+        <span class="unit">Practical 5 &middot; Unit 5</span>
+        <h2>Personal Portfolio Website</h2>
+        <p>Organized multi-folder portfolio (HTML, CSS, JS, images) ready for GitHub hosting and Netlify/Vercel deployment.</p>
+        <span class="cta">Open Portfolio &rarr;</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Purva Soni &middot; Web Development Laboratory Practical Submission
+    </div>
+  </footer>
+</body>
+</html>

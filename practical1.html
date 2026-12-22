@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purva Soni | Personal Profile</title>
+  <meta name="description" content="Personal profile webpage of Purva Soni, Computer Science student at Rungta International Skills University, Bhilai.">
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --ink: #1b2430;
+      --muted: #526071;
+      --accent: #0f6270;
+      --accent-soft: #e6f2f4;
+      --border: #dfe5ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(15, 98, 112, 0.3);
+    }
+
+    a:hover,
+    a:focus-visible {
+      border-bottom-color: var(--accent);
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.25rem 1.25rem;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+    }
+
+    .profile-figure {
+      margin: 0;
+    }
+
+    .profile-figure img {
+      display: block;
+      width: 148px;
+      height: 148px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--accent-soft);
+      box-shadow: 0 6px 18px rgba(27, 36, 48, 0.08);
+    }
+
+    .profile-figure figcaption {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .meta-tag {
+      display: inline-block;
+      margin-top: 0.65rem;
+      padding: 0.2rem 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border-radius: 999px;
+    }
+
+    nav {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      font-weight: 600;
+      font-size: 0.94rem;
+      border-bottom: none;
+      color: var(--muted);
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+    }
+
+    main {
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      margin: 0 0 0.9rem;
+      font-size: 1.3rem;
+      color: var(--ink);
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 0.4rem;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    th,
+    td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+    }
+
+    thead th {
+      background-color: var(--accent-soft);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafbfc;
+    }
+
+    .interest-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.45rem 1.5rem;
+    }
+
+    .links-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 1.25rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer p {
+      margin: 0.2rem 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="profile-header">
+        <figure class="profile-figure">
+          <img
+            src="images/profile.jpg"
+            alt="Portrait of Purva Soni, a Computer Science student"
+            width="148"
+            height="148"
+          >
+          <figcaption>Purva Soni — Profile Photograph</figcaption>
+        </figure>
+        <div>
+          <h1>Purva Soni</h1>
+          <p class="subtitle">Computer Science &amp; Engineering Student &middot; Aspiring Web Developer</p>
+          <span class="meta-tag">Rungta International Skills University, Bhilai</span>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#introduction">Introduction</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#links">Useful Links</a></li>
+          <li><a href="index.html">Back to Lab Index</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section id="introduction" aria-labelledby="intro-heading">
+        <h2 id="intro-heading">Introduction</h2>
+        <p>
+          Hello! I am <strong>Purva Soni</strong>, an undergraduate student in the
+          School of Computer Science and Engineering at Rungta International Skills
+          University, Bhilai. I enjoy building clean, accessible, and responsive
+          websites using semantic HTML5, modern CSS, and JavaScript.
+        </p>
+        <p>
+          This webpage was created for <em>Practical 1 (Unit 1: HTML Fundamentals)</em>
+          of the Web Development Laboratory (<code>RU-100-01-00002-V2</code>, Set C).
+          It demonstrates core HTML5 document structure, semantic elements, accessible
+          images, anchor links, and structured tables.
+        </p>
+      </section>
+
+      <section id="education" aria-labelledby="edu-heading">
+        <h2 id="edu-heading">Education</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Academic Qualifications Summary</caption>
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution / Board</th>
+                <th scope="col">Field / Stream</th>
+                <th scope="col">Year</th>
+                <th scope="col">Status / Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.Tech (CSE)</td>
+                <td>Rungta International Skills University, Bhilai</td>
+                <td>Computer Science &amp; Engineering</td>
+                <td>2025 &ndash; Present</td>
+                <td>Pursuing</td>
+              </tr>
+              <tr>
+                <td>Higher Secondary (Class XII)</td>
+                <td>CBSE / State Board</td>
+                <td>Science (PCM + Computer Science)</td>
+                <td>2025</td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <td>Secondary (Class X)</td>
+                <td>CBSE / State Board</td>
+                <td>General Studies</td>
+                <td>2023</td>
+                <td>Completed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="interests" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Interests &amp; Hobbies</h2>
+        <ul class="interest-list">
+          <li><strong>Web Development:</strong> Designing clean user interfaces with HTML, CSS, and JavaScript.</li>
+          <li><strong>Problem Solving:</strong> Practicing logical thinking and algorithmic puzzles.</li>
+          <li><strong>Open Source:</strong> Exploring student projects and publishing code on GitHub.</li>
+          <li><strong>UI/UX Design:</strong> Studying typography, contrast, and mobile-first layouts.</li>
+          <li><strong>Reading &amp; Tech Blogs:</strong> Keeping up with web standards and developer tools.</li>
+          <li><strong>Campus Events:</strong> Participating in hackathons and technical workshops.</li>
+        </ul>
+      </section>
+
+      <section id="links" aria-labelledby="links-heading">
+        <h2 id="links-heading">Useful Links &amp; Contact</h2>
+        <p>Explore my work, favorite web development resources, or reach out via email:</p>
+        <div class="links-grid">
+          <a href="https://github.com/purwasoni4-tech" target="_blank" rel="noopener noreferrer">
+            GitHub Profile (purwasoni4-tech)
+          </a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+            MDN Web Docs &mdash; HTML Guide
+          </a>
+          <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">
+            W3Schools HTML Reference
+          </a>
+          <!-- Replace the placeholder email below with your preferred contact email -->
+          <a href="mailto:purwasoni4@example.com?subject=Hello%20from%20Web%20Dev%20Lab">
+            Email: purwasoni4@example.com
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Purva Soni &middot; Practical 1: Personal Profile Webpage</p>
+      <p>Course: Web Development Laboratory (RU-100-01-00002-V2 | Set C)</p>
+    </div>
+  </footer>
+</body>
+</html>

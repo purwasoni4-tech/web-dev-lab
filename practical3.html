@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanso Desk | Product Showcase</title>
+  <meta name="description" content="Modern desk and everyday gear product showcase built with CSS Grid, Flexbox, transitions, positioning, and responsive media queries.">
+  <link rel="stylesheet" href="css/practical3.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Kanso<span>Gear</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#highlights">Why Kanso</a></li>
+          <li><a href="index.html">Lab Index</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Practical 3 &middot; External CSS Showcase</p>
+        <h1>Thoughtful essentials for your study desk.</h1>
+        <p class="hero-copy">
+          Minimalist audio, desk hardware, and everyday carry designed for calm focus.
+          Built entirely with external CSS Grid, box-model spacing, hover transitions,
+          positioned sale badges, and responsive media queries.
+        </p>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Featured Collection</h2>
+          <p>4 curated studio products</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="card-media">
+              <span class="badge badge-sale">Sale &minus;25%</span>
+              <img
+                src="images/prod-headphones.svg"
+                alt="Matte charcoal over-ear wireless noise-cancelling headphones"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-body">
+              <span class="category">Audio</span>
+              <h3 class="product-title">Aura Quiet ANC Headphones</h3>
+              <p class="product-desc">
+                Plush memory-foam earcups, adaptive noise cancellation, and 38-hour
+                battery life for deep study sessions.
+              </p>
+              <div class="card-footer">
+                <div class="price-group">
+                  <span class="price">&#8377;4,499</span>
+                  <span class="old-price">&#8377;5,999</span>
+                </div>
+                <button type="button" class="btn-buy">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <span class="badge badge-new">New</span>
+              <img
+                src="images/prod-smartwatch.jpg"
+                alt="Minimalist brushed-aluminum smartwatch with a dark slate strap"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-body">
+              <span class="category">Wearable</span>
+              <h3 class="product-title">Tempo S2 Smartwatch</h3>
+              <p class="product-desc">
+                Brushed aluminum frame, crisp AMOLED display, focus timers, and
+                7-day battery backup with fast magnetic charging.
+              </p>
+              <div class="card-footer">
+                <div class="price-group">
+                  <span class="price">&#8377;6,299</span>
+                </div>
+                <button type="button" class="btn-buy">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <span class="badge badge-hot">Bestseller</span>
+              <img
+                src="images/prod-keyboard.jpg"
+                alt="Compact 75 percent mechanical keyboard with cream, slate, and terracotta keycaps"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-body">
+              <span class="category">Desk Hardware</span>
+              <h3 class="product-title">Keyline 75 Mechanical Keyboard</h3>
+              <p class="product-desc">
+                Gasket-mounted 75% layout with quiet tactile switches, PBT keycaps,
+                and dual Bluetooth/USB-C connectivity.
+              </p>
+              <div class="card-footer">
+                <div class="price-group">
+                  <span class="price">&#8377;5,499</span>
+                  <span class="old-price">&#8377;6,499</span>
+                </div>
+                <button type="button" class="btn-buy">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-media">
+              <span class="badge badge-sale">Sale &minus;15%</span>
+              <img
+                src="images/prod-bottle.jpg"
+                alt="Matte sage-green insulated stainless steel water bottle"
+                width="400"
+                height="300"
+              >
+            </div>
+            <div class="card-body">
+              <span class="category">Everyday Carry</span>
+              <h3 class="product-title">Moss Insulated Bottle (750 ml)</h3>
+              <p class="product-desc">
+                Double-wall vacuum stainless steel keeps drinks cold for 24 hours
+                with a leak-proof matte powder coat finish.
+              </p>
+              <div class="card-footer">
+                <div class="price-group">
+                  <span class="price">&#8377;1,199</span>
+                  <span class="old-price">&#8377;1,399</span>
+                </div>
+                <button type="button" class="btn-buy">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="perks-section">
+      <div class="container perks-grid">
+        <div class="perk">
+          <h3>Free Campus Delivery</h3>
+          <p>Dispatched within 24 hours on all orders above &#8377;999.</p>
+        </div>
+        <div class="perk">
+          <h3>1-Year Warranty</h3>
+          <p>Easy replacement support for audio and desk hardware.</p>
+        </div>
+        <div class="perk">
+          <h3>Student Discount</h3>
+          <p>Extra 10% off with a verified university email address.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 KansoGear Demo Store &middot; Designed by Purva Soni (<a href="https://github.com/purwasoni4-tech" target="_blank" rel="noopener noreferrer">purwasoni4-tech</a>)</p>
+      <p>Practical 3: CSS Product Showcase (RU-100-01-00002-V2 | Set C)</p>
+    </div>
+  </footer>
+</body>
+</html>
